@@ -1,4 +1,4 @@
-* # Overgangen:
+Overgangen:
 * lening - schuld
 * water - thee 
 * vakantie - school
@@ -23,7 +23,7 @@
 * niet begrijpen - begrijpen
 * les - pauze
 
-* # Vragen:
+Vragen:
 * Weet je je dromen nog ?
 * Wanneer kun je niet slapen?
 * Hoe laat sta je op?
