@@ -31,6 +31,7 @@ Prijs: $10.95<br>
 Geluidssensor<br>
 Moeilijkheid: ★★<br>
 Wanneer er geluid gedetecteerd wordt, bijvoorbeeld klappen kan er een signaal gestuurd worden.<br>
+Gegevens:<br>
 
 **PIR Motion Sensor (JST)SEN-13285 ROHS**
 
@@ -38,6 +39,7 @@ Prijs: $9.95<br>
 Bewegingssensor<br>
 Moeilijkheid: ★★<br>
 Als er een beweging is of juist een bepaalde tijd geen beweging, dan kun je hier op inspelen door een signaal te sturen.<br>
+Gegevens:<br>
 Werkt met 5 tot 12V<br>
 
 **Mini Photocell SEN-09088 ROHS**
@@ -46,6 +48,7 @@ Prijs: $9.95<br>
 Licht sensor<br>
 Moeilijkheid: ***<br>
 Meet hoeveel licht er is, wanneer er bijvoorbeeld geen licht is kun je een signaal laten uit sturen.<br>
+Gegevens:<br>
 Light resistance : ~1k Ohm<br>
 Dark resistance : ~10k Ohm<br>
 Max voltage : 150V<br>
