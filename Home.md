@@ -1,4 +1,4 @@
-# Dit is het ubipsych blog van Wendy Bakker!
+## Dit is het ubipsych blog van Wendy Bakker!
 
 ## Week 1
 **Dinsdag 09 februari**<br>
