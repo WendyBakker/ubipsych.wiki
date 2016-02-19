@@ -1,6 +1,4 @@
-**Temperature Sensor - TMP36**
-
-SEN-10988 ROHS<br>
+**Temperature Sensor - TMP36 SEN-10988 ROHS**<br>
 Prijs: $1.50<br>
 Temperatuur sensor<br>
 Moeilijkheid: ★<br>
