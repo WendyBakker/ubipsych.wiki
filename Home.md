@@ -8,7 +8,7 @@ Analyseren<br>
 
 **Woensdag 10 februari**<br>
 Prototypen<br>
-[Week 1 ONTWERP (voldoende) ontwerpuitdagingen, vragen, testontwerp #3 Woensdag 10 februari](https://github.com/WendyBakker/ubipsych/wiki/Week-1---ONTWERP---ontwerpuitdagingen,-vragen,-testontwerp-%233---Woensdag-10-februari)<br>
+[ONTWERP (voldoende) ontwerpuitdagingen, vragen, testontwerp #3 Woensdag 10 februari](https://github.com/WendyBakker/ubipsych/wiki/Week-1---ONTWERP---ontwerpuitdagingen,-vragen,-testontwerp-%233---Woensdag-10-februari)<br>
 
 ## Week 2
 **Dinsdag 16 februari**<br>
