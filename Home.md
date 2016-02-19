@@ -1,4 +1,5 @@
 ## Dit is het ubipsych blog van Wendy Bakker!
+[Team: Ubispies](https://github.com/Ingevandam/Ubi-spies/wiki)
 
 ## Week 1
 **Dinsdag 09 februari**<br>
