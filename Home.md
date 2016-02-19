@@ -16,7 +16,7 @@ Testen<br>
 Analyseren<br>
 
 **Woensdag 17 februari**<br>
-[PROTOTYPEN (voldoende) Arduino vs. Q Edison #12](https://github.com/WendyBakker/ubipsych/wiki/Week-2----Prototypen-Arduino:-can-you-feel-me%3F-%2313)<br>
+[PROTOTYPEN (voldoende) Arduino vs. Q Edison #12](https://github.com/WendyBakker/ubipsych/wiki/Week-2---PROTOTYPEN-Arduino-vs.-Q-Edison-%2312)<br>
 [PROTOTYPEN (goed) Arduino: can you feel me? #13](https://github.com/WendyBakker/ubipsych/wiki/Week-2----Prototypen-Arduino:-can-you-feel-me%3F-%2313)<br>
 
 [ONTWERPEN (voldoende) Probleem opdelen #18](https://github.com/WendyBakker/ubipsych/wiki/Week-2---ONTWERPEN-Probleem-opdelen-%2318)<br>
