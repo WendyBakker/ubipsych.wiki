@@ -8,7 +8,7 @@ Analyseren<br>
 
 **Woensdag 10 februari**<br>
 [PROTOTYPEN (voldoende) Q Edison *and beyond* #6](https://github.com/Ingevandam/Ubi-spies/wiki/Ontwerpen-woensdag-10-februari#ontwerpen-woensdag-10-februari)<br>
-[PROTOTYPEN (goed) Q Edison *and beyond* #6](https://github.com/Ingevandam/Ubi-spies/wiki/Ontwerpen-woensdag-10-februari#ontwerpen-woensdag-10-februari)
+[PROTOTYPEN (goed) Q Edison *and beyond* #6](https://github.com/Ingevandam/Ubi-spies/wiki/Ontwerpen-woensdag-10-februari#ontwerpen-woensdag-10-februari)<br>
 [ONTWERPEN (voldoende) ontwerpuitdagingen, vragen, testontwerp #3 Woensdag 10 februari](https://github.com/WendyBakker/ubipsych/wiki/Week-2---ONTWERPEN-Probleem-opdelen-%2318)<br>
 
 ## Week 2
