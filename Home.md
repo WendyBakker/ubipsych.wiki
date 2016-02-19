@@ -16,7 +16,7 @@ Testen<br>
 Analyseren<br>
 
 **Woensdag 17 februari**<br>
-Prototypen<br>
+[PROTOTYPEN (voldoende) Arduino vs. Q Edison #12](https://github.com/WendyBakker/ubipsych/wiki/Week-2----Prototypen-Arduino:-can-you-feel-me%3F-%2313)<br>
 [ONTWERPEN (voldoende) Probleem opdelen #18 dinsdag 16 februari](https://github.com/WendyBakker/ubipsych/wiki/Week-2---ONTWERPEN-Probleem-opdelen-%2318----dinsdag-16-februari)<br>
 
 
