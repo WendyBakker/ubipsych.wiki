@@ -3,8 +3,8 @@ Team: [Ubispies](https://github.com/Ingevandam/Ubi-spies/wiki)
 
 ## Week 1
 **Dinsdag 09 februari**<br>
-[TESTEN](https://github.com/Ingevandam/Ubi-spies/wiki/Testen-Dinsdag-09-februari#testen-dinsdag-09-februari)<br>
-Analyseren<br>
+[TESTEN](https://github.com/Ingevandam/Ubi-spies/wiki/Testen-Dinsdag-09-februari#testen-dinsdag-09-februari)
+[ANALYSEREN](https://github.com/Ingevandam/Ubi-spies/wiki/Analyse-dinsdag-09-februari#analyse-dinsdag-09-februari)<br>
 
 **Woensdag 10 februari**<br>
 [PROTOTYPEN (voldoende) Q Edison *and beyond* #6](https://github.com/Ingevandam/Ubi-spies/wiki/Ontwerpen-woensdag-10-februari#ontwerpen-woensdag-10-februari)<br>
