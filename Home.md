@@ -17,7 +17,7 @@ Analyseren<br>
 
 **Woensdag 17 februari**<br>
 Prototypen<br>
-[Ontwerpen](https://github.com/WendyBakker/ubipsych/wiki/Week-2---ONTWERPEN-Probleem-opdelen-%2318----dinsdag-16-februari)<br>
+[ONTWERPEN (voldoende) Probleem opdelen #18 dinsdag 16 februari](https://github.com/WendyBakker/ubipsych/wiki/Week-2---ONTWERPEN-Probleem-opdelen-%2318----dinsdag-16-februari)<br>
 
 
 ## Week 3
