@@ -7,7 +7,7 @@ Team: [Ubispies](https://github.com/Ingevandam/Ubi-spies/wiki)
 [ANALYSEREN](https://github.com/Ingevandam/Ubi-spies/wiki/Analyse-dinsdag-09-februari#analyse-dinsdag-09-februari)<br>
 
 **Woensdag 10 februari**<br>
-[PROTOTYPEN (voldoende) Q Edison *and beyond* #6](https://github.com/Ingevandam/Ubi-spies/wiki/Ontwerpen-woensdag-10-februari#ontwerpen-woensdag-10-februari)<br>
+[PROTOTYPEN](https://github.com/Ingevandam/Ubi-spies/wiki/Ontwerpen-woensdag-10-februari#ontwerpen-woensdag-10-februari)<br>
 [ONTWERPEN](https://github.com/Ingevandam/Ubi-spies/wiki/Ontwerpen-woensdag-10-februari#ontwerpen-woensdag-10-februari)<br>
 
 ## Week 2
