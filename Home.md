@@ -1,7 +1,7 @@
 # Dit is het ubipsych blog van Wendy Bakker!
 
 ## Week 1
-**Dinsdag 09 februari **<br>
+**Dinsdag 09 februari**<br>
 Testen<br>
 Analyseren<br>
 
