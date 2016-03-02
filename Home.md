@@ -12,9 +12,12 @@ Team: [Ubispies](https://github.com/Ingevandam/Ubi-spies/wiki)
 
 ## Week 2
 **Dinsdag 16 februari**<br>
-Testen<br>
-Analyseren<br>
-
+[TESTEN (voldoende)]()<br>
+[TESTEN (goed)]()<br>
+<br>
+[ANALYSEREN (voldoende)]()<br>
+[ANALYSEREN (goed)]()<br>
+<br>
 **Woensdag 17 februari**<br>
 [PROTOTYPEN (voldoende) Arduino vs. Q Edison #12](https://github.com/WendyBakker/ubipsych/wiki/Week-2---PROTOTYPEN-Arduino-vs.-Q-Edison-%2312)<br>
 [PROTOTYPEN (goed) Arduino: can you feel me? #13](https://github.com/WendyBakker/ubipsych/wiki/Week-2----Prototypen-Arduino:-can-you-feel-me%3F-%2313)<br>
@@ -25,8 +28,11 @@ Analyseren<br>
 
 ## Week 3
 **Dinsdag 1 maart**<br>
-[TESTEN]()<br>
-[ANALYSEREN]()<br>
+[TESTEN (voldoende)]()<br>
+[TESTEN (goed)]()<br>
+<br>
+[ANALYSEREN (voldoende)]()<br>
+[ANALYSEREN (goed)]()<br>
 <br>
 **Woensdag 2 maart**<br>
 [ONTWERPEN (voldoende) Vul het vacuüm #25](https://github.com/WendyBakker/ubipsych/wiki/ONTWERPEN-(voldoende)-Vul-het-vacuum-%2325-woensdag-2-maart)<br>
@@ -40,11 +46,13 @@ Prototypen
 **Dinsdag 15 maart**<br>
 [TESTEN (voldoende)]()<br>
 [TESTEN (goed)]()<br>
+<br>
 [ANALYSEREN (voldoende)]()<br>
 [ANALYSEREN (goed)]()<br>
 <br>
 **Woensdag 16 maart**<br>
 [ONTWERPEN (voldoende) ]()<br>
 [ONTWERPEN (goed) ]()<br>
+<br>
 [PROTOTYPEN (voldoende)]()<br>
 [PROTOTYPEN(goed)]()<br>
