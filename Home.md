@@ -28,8 +28,8 @@ Team: [Ubispies](https://github.com/Ingevandam/Ubi-spies/wiki)
 
 ## Week 3
 **Dinsdag 1 maart**<br>
-[TESTEN (voldoende)]()<br>
-[TESTEN (goed)]()<br>
+[TESTEN (voldoende)Communicatie als zuivere vorm van informatiedracht #23]()<br>
+[TESTEN (goed)Test-resultaten tonen in een grafiek & Hoe betrouwbaar zijn deze data? #22]()<br>
 <br>
 [ANALYSEREN (voldoende)]()<br>
 [ANALYSEREN (goed)]()<br>
