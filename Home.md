@@ -28,8 +28,8 @@ Team: [Ubispies](https://github.com/Ingevandam/Ubi-spies/wiki)
 
 ## Week 3
 **Dinsdag 1 maart**<br>
-[TESTEN (voldoende)Communicatie als zuivere vorm van informatiedracht #23]()<br>
-[TESTEN (goed)Test-resultaten tonen in een grafiek & Hoe betrouwbaar zijn deze data? #22]()<br>
+[TESTEN (voldoende)Communicatie als zuivere vorm van informatiedracht #23](https://github.com/WendyBakker/ubipsych/wiki/%5BTESTEN-(voldoende)Communicatie-als-zuivere-vorm-van-informatiedracht-%2323-dinsdag-1-maart)<br>
+[TESTEN (goed)Test-resultaten tonen in een grafiek & Hoe betrouwbaar zijn deze data? #22](https://github.com/WendyBakker/ubipsych/wiki/TESTEN-(goed)Test-resultaten-tonen-in-een-grafiek-&-Hoe-betrouwbaar-zijn-deze-data%3F-%2322-dinsdag-1-maart)<br>
 <br>
 [ANALYSEREN (voldoende)]()<br>
 [ANALYSEREN (goed)]()<br>
