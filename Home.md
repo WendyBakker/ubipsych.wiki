@@ -31,8 +31,8 @@ Team: [Ubispies](https://github.com/Ingevandam/Ubi-spies/wiki)
 [TESTEN (voldoende)Communicatie als zuivere vorm van informatiedracht #23](https://github.com/WendyBakker/ubipsych/wiki/%5BTESTEN-(voldoende)Communicatie-als-zuivere-vorm-van-informatiedracht-%2323-dinsdag-1-maart)<br>
 [TESTEN (goed)Test-resultaten tonen in een grafiek & Hoe betrouwbaar zijn deze data? #22](https://github.com/WendyBakker/ubipsych/wiki/TESTEN-(goed)Test-resultaten-tonen-in-een-grafiek-&-Hoe-betrouwbaar-zijn-deze-data%3F-%2322-dinsdag-1-maart)<br>
 <br>
-[ANALYSEREN (voldoende)]()<br>
-[ANALYSEREN (goed)]()<br>
+[ANALYSEREN (voldoende) Communicatie als zuivere vorm van informatiedracht #23](https://github.com/WendyBakker/ubipsych/wiki/ANALYSE-(voldoende)-Communicatie-als-zuivere-vorm-van-informatiedracht-%2323-dinsdag-1-maart)<br>
+[ANALYSEREN (goed)De toekomst van Mens-Machine-Interactie Is brein-machine communicatie #24](https://github.com/WendyBakker/ubipsych/wiki/ANALYSE-(goed)-De-toekomst-van-Mens-Machine-Interactie-Is-brein-machine-communicatie-%2324-dinsdag-1-maart)<br>
 <br>
 **Woensdag 2 maart**<br>
 [ONTWERPEN (voldoende) Vul het vacuüm #25](https://github.com/WendyBakker/ubipsych/wiki/ONTWERPEN-(voldoende)-Vul-het-vacuum-%2325-woensdag-2-maart)<br>
