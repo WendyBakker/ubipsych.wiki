@@ -41,6 +41,8 @@ Prototypen
 [TESTEN (voldoende)]()<br>
 [TESTEN (goed)]()<br>
 [ANALYSEREN (voldoende)]()<br>
+[ANALYSEREN (goed)]()<br>
+<br>
 **Woensdag 16 maart**<br>
 [ONTWERPEN (voldoende) ]()<br>
 [ONTWERPEN (goed) ]()<br>
