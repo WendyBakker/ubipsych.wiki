@@ -37,7 +37,9 @@ Team: [Ubispies](https://github.com/Ingevandam/Ubi-spies/wiki)
 **Woensdag 2 maart**<br>
 [ONTWERPEN (voldoende) Vul het vacuüm #25](https://github.com/WendyBakker/ubipsych/wiki/ONTWERPEN-(voldoende)-Vul-het-vacuum-%2325-woensdag-2-maart)<br>
 [ONTWERPEN (goed) Voorbij het vacuum #26](https://github.com/WendyBakker/ubipsych/wiki/ONTWERPEN-(goed)-Voorbij-het-vacuum-%2326-woensdag-2-maart)<br>
-Prototypen
+<br>
+[PROTOTYPEN (voldoende)sensor, open u! #27](https://github.com/WendyBakker/ubipsych/wiki/PROTOTYPEN-(voldoende)sensor,-open-u!-%2327-woensdag-2-maart)<br>
+[PROTOTYPEN(goed)na input komt... #28](https://github.com/WendyBakker/ubipsych/wiki/PROTOTYPEN(goed)na-input-komt...-%2328-woensdag-2-maart)<br>
 
 
 
