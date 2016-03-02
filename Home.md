@@ -24,10 +24,11 @@ Analyseren<br>
 
 
 ## Week 3
-Dinsdag 1 maart<br>
+**Dinsdag 1 maart**<br>
 Testen<br>
 Analyseren<br>
-Woensdag 2 maart<br>
+<br>
+**Woensdag 2 maart**<br>
 [ONTWERPEN (voldoende) Vul het vacuüm #25](https://github.com/WendyBakker/ubipsych/wiki/ONTWERPEN-(voldoende)-Vul-het-vacuum-%2325-woensdag-2-maart)<br>
 [ONTWERPEN (goed) Voorbij het vacuum #26](https://github.com/WendyBakker/ubipsych/wiki/ONTWERPEN-(goed)-Voorbij-het-vacuum-%2326-woensdag-2-maart)<br>
 Prototypen
